@@ -2,7 +2,7 @@
 
 ## About me
 
-I'm a Computer Science (Data Science) graduate who builds AI applications in Python, with a focus on document question answering, retrieval and AI agents.
+I'm a **Full-Stack AI Engineer** and Computer Science (Data Science) graduate. I build AI applications in Python, from data processing and AI agents to APIs, interfaces and dashboards.
 
 - 💼 Interned at Capgemini India as a Full-Stack AI Developer (Jan – Jul 2026)
 - 🎓 B.Tech, KIT's College of Engineering, Kolhapur (2022 – 2026)
