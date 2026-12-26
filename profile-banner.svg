@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" role="img" aria-labelledby="title">
+  <title id="title">Atharva Shinde, Python and AI projects</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#10213d"/>
+      <stop offset="1" stop-color="#174b61"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="250" rx="20" fill="url(#bg)"/>
+  <g fill="none" stroke="#5eead4" opacity=".24" stroke-width="2">
+    <circle cx="1020" cy="125" r="95"/>
+    <circle cx="1020" cy="125" r="70"/>
+    <circle cx="1020" cy="125" r="45"/>
+    <path d="M900 125h240M1020 10v230"/>
+  </g>
+  <rect x="52" y="44" width="54" height="5" rx="2" fill="#5eead4"/>
+  <text x="52" y="119" font-family="Segoe UI,Arial,sans-serif" font-size="56" font-weight="700" fill="#f8fafc">Atharva Shinde</text>
+  <text x="54" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#cbd5e1">Python, document AI and practical software projects</text>
+</svg>
