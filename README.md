@@ -1,14 +1,34 @@
 ![Atharva Shinde profile banner](profile-banner.svg)
 
-## About
+## About me
 
-I build Python projects focused on document processing and AI-assisted applications.
+I'm a Computer Science (Data Science) graduate who builds AI applications in Python, with a focus on document question answering, retrieval and AI agents.
+
+- 💼 Interned at Capgemini India as a Full-Stack AI Developer (Jan – Jul 2026)
+- 🎓 B.Tech, KIT's College of Engineering, Kolhapur (2022 – 2026)
 
 ## Featured project
 
-**[PageIndex RAG](https://github.com/atharvashinde9525o/PageIndex-for-Local-Systems)**  
-A Streamlit app that indexes PDFs and finds relevant page excerpts with citations.
+### [PageIndex RAG](https://github.com/atharvashinde9525o/PageIndex-for-Local-Systems)
 
-## Technologies
+PageIndex RAG is a Streamlit app for asking questions about PDF documents. It extracts page text, builds a section tree, and returns matching excerpts with page citations, with optional LLM based summaries.
 
-Python · Streamlit · PyMuPDF · Groq API
+- Vectorless retrieval, so no external vector database is needed
+- Page-level citations make results easy to verify
+
+`Python` `Streamlit` `PyMuPDF` `Groq API`
+
+## Skills and knowledge
+
+| Area | Tools and concepts |
+| --- | --- |
+| Languages | Python, SQL (PostgreSQL, MySQL) |
+| Generative AI | RAG, LangChain, LangGraph, MCP, Azure |
+| Data and ML | Data Science, Machine Learning, Deep Learning, LLM fine-tuning, Power BI |
+| Web and APIs | Streamlit, Flask, FastAPI |
+| Problem solving | AI agent workflows, CP-SAT scheduling, data validation |
+
+## Training
+
+- Agentic AI, RAG, LangChain and LangGraph bootcamps (Udemy)
+- Data Analytics, AI Agents and MCP (Capgemini)
