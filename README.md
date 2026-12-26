@@ -1,11 +1,11 @@
-![Atharva Shinde profile banner](https://raw.githubusercontent.com/atharvashinde9525o/atharvashinde9525o/main/profile-banner.svg?v=3ed1bf8)
+![Atharva Shinde profile banner](atharva-ai-banner.svg)
 
 ## About me
 
 I'm a **Full-Stack AI Engineer** and Computer Science (Data Science) graduate. I build AI applications in Python, from data processing and AI agents to APIs, interfaces and dashboards.
 
-- Interned at Capgemini India as a Full-Stack AI Developer (Jan – Jul 2026)
-- 🎓B.Tech, KIT's College of Engineering, Kolhapur (2022 – 2026)
+- 💼 Interned at Capgemini India as a Full-Stack AI Developer (Jan – Jul 2026)
+- 🎓 B.Tech, KIT's College of Engineering, Kolhapur (2022 – 2026)
 
 ## Featured project
 
